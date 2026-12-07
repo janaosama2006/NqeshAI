@@ -1,0 +1,7 @@
+.env
+venv312/
+__pycache__/
+*.safetensors
+grader_v2_backup/
+data/processed/
+processed/

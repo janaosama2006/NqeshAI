@@ -1,0 +1,25 @@
+{
+  "version": 3,
+  "has_emb": true,
+  "has_neural": true,
+  "n_neural": 2,
+  "members": [
+    [
+      "cross-encoder/stsb-roberta-base",
+      42
+    ],
+    [
+      "cross-encoder/stsb-roberta-base",
+      43
+    ]
+  ],
+  "blend_coef": [
+    0.32905083856258105,
+    0.39109590102744474
+  ],
+  "blend_intercept": 0.2647483398392497,
+  "hi": 0.8,
+  "lo": 0.4,
+  "train_mean": 0.8346063525925355,
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2"
+}

@@ -1,0 +1,14 @@
+# only for AI_MODE=local:  pip install -r requirements.txt -r requirements-local.txt
+# use the SAME scikit-learn version that Colab used for training
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+joblib
+torch
+transformers
+sentence-transformers
+sentencepiece
+protobuf
+faster-whisper
