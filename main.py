@@ -2,8 +2,8 @@ import json
 import os
 import re
 from typing import List, Optional
-from download_models import download_all
-download_all()
+#from download_models import download_all
+#download_all()
 
 from fastapi import (FastAPI, Depends, HTTPException, status, Request, Query,
                      UploadFile, File, Form, Response)
@@ -66,9 +66,9 @@ def client_ip(request: Request):
 
 
 # ------------------------------------------------------------------ auth
-@app.get("/")
-def read_root():
-    return {"message": "Welcome to Nqesh Backend API!"}
+#@app.get("/")
+#def read_root():
+  #  return {"message": "Welcome to Nqesh Backend API!"}
 
 
 @app.get("/ai/status")
